@@ -1,0 +1,4 @@
+line 4: litres must be a whole number
+line 5: litres must be from 1 to 100
+line 8: expected 2 values
+line 10: litres must be from 1 to 100
